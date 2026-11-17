@@ -20,7 +20,7 @@ class ExpensesList extends StatelessWidget {
         background: Container(
           color: Theme.of(context).colorScheme.error.withValues(alpha: .75),
           margin: EdgeInsets.symmetric(
-            horizontal: 16,
+            horizontal: Theme.of(context).cardTheme.margin!.horizontal,
           ),
         ),
         onDismissed: (direction) {
