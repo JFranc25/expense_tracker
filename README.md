@@ -26,3 +26,7 @@ Current Flutter uses CardThemeData instead of CardTheme, and withValues instead 
 Obvious incomplete snippets/typos in the lesson are resolved so the final app compiles.
 Cancel is a TextButton as pictured in the reference. Theme shades can differ by Flutter version.
 Expenses are held in memory and reset when the app restarts, as in the notes.
+
+## Responsive layout
+
+The form scrolls above the keyboard and stacks controls on narrow screens. At 600 logical pixels, amount/date controls share a row and the main screen places chart/list side by side. SafeArea avoids system insets, while Wrap keeps action buttons and card details from overflowing.

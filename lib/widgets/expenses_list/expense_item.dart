@@ -15,11 +15,14 @@ class ExpenseItem extends StatelessWidget {
           children: [
             Text(expense.title, style: Theme.of(context).textTheme.titleLarge),
             const SizedBox(height: 4),
-            Row(
+            Wrap(
+              spacing: 16,
+              runSpacing: 8,
+              alignment: WrapAlignment.spaceBetween,
               children: [
                 Text('\$${expense.amount.toStringAsFixed(2)}'),
-                const Spacer(),
                 Row(
+                  mainAxisSize: MainAxisSize.min,
                   children: [
                     Icon(categoryIcons[expense.category]),
                     const SizedBox(width: 8),
